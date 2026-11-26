@@ -541,5 +541,10 @@ hash = "7a790f4692dc086eb5a824e5b6a1f0b3d34ce794ccd573150cc83904022d22ff"
 metafile = true
 
 [[files]]
+file = "resourcepacks/welcome-to-heaven-eyecandy.pw.toml"
+hash = "b064f4285bf0e4f49961657e1c7ec30f77e200d7b585742463c8c0465daadfe6"
+metafile = true
+
+[[files]]
 file = "servers.dat"
 hash = "f88377e4a2a08a3446b81853a4558c80e96dd8f03b85f09db44a1f4f57ebb763"

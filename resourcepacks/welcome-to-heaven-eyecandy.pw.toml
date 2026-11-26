@@ -1,0 +1,13 @@
+name = "Welcome To Heaven Eyecandy"
+filename = "WelcomeToHeaven-1.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mTqzWTjw/versions/rpLx8lmD/WelcomeToHeaven-1.0.zip"
+hash-format = "sha512"
+hash = "7a208586cfe1f1af8873c3e4b84c77f9bf1835f1b160cfb0b9e453775c31e635ede5ceb466519365b831b94cf71b5d2a9ee6aa92d54a09535800372101800697"
+
+[update]
+[update.modrinth]
+mod-id = "mTqzWTjw"
+version = "rpLx8lmD"
