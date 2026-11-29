@@ -214,6 +214,11 @@ hash = "d7145fd1bd8b4bb6a3b84652a96a68870fb3ab32230f27520bb9362fd17ec39f"
 metafile = true
 
 [[files]]
+file = "mods/mrw.pw.toml"
+hash = "3dfcad6ef88d3851f5235f73158fbf24ff464bbf3c83eda25cba37a513a30e19"
+metafile = true
+
+[[files]]
 file = "mods/mtr-france-addon.pw.toml"
 hash = "eadda92f7bf67cdf9cc27640a35b009c589e1e572807f662776b3142e6c65ae7"
 metafile = true
@@ -331,6 +336,10 @@ metafile = true
 [[files]]
 file = "resourcepacks/DMR-New-Trains.zip"
 hash = "051cd552029cc93c34bcdae4a6ed8fd3d7e8be30b865855c92748ae991b38a2f"
+
+[[files]]
+file = "resourcepacks/Leah's Rail Pack v1.0.0.zip"
+hash = "886901b72ad158e9ce723093ed912035a6d7a869291a6a161a2edc335bc63e8f"
 
 [[files]]
 file = "resourcepacks/Mini_plane_2.0 (1).zip"
