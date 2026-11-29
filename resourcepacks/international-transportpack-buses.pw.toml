@@ -1,11 +1,11 @@
 name = "[MTR/NTE] International TransportPack"
-filename = "ITP 2.4 General Electro.zip"
+filename = "ITP 2.4 General Buses.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/CVOtH8yC/versions/GRaeEdv7/ITP%202.4%20General%20Electro.zip"
+url = "https://cdn.modrinth.com/data/CVOtH8yC/versions/GRaeEdv7/ITP%202.4%20Moscow%20Buses.zip"
 hash-format = "sha512"
-hash = "4aefd2f5575707acc8b0bdc1941bec28b67f435277048892bca2c848af30688da98977dd8fc4c71f11ff8bb5a9cab7716c0a79e7004cc924694acc4d8d8b32da"
+hash = "8c870159fb70ccd5af511e4d2a34150e9c222846ad0e0d8e238dc841f0deeaf53598b1f651a75c09de4130f76fd1f22ac534382811dd3c430e29544b0747808d"
 
 [update]
 [update.modrinth]
