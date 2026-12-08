@@ -1,0 +1,13 @@
+name = "British Transport Addon"
+filename = "BTA-fabric-1.0.0-beta.3+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EohbPKqQ/versions/eZbzuQL6/BTA-fabric-1.0.0-beta.3%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "3f96b2b695fe16ea4c2837c889410b1de8320491a47384aa19b75cb4df361795ca6e848b4540f08c9f915353c7603b2086a5ca0ad6a352f6d09156ac9d70f16e"
+
+[update]
+[update.modrinth]
+mod-id = "EohbPKqQ"
+version = "eZbzuQL6"

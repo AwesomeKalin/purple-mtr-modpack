@@ -1,13 +1,13 @@
 name = "Leah's Conglomerated Resources"
-filename = "Lucassian Railways Pack v0.5.1.zip"
+filename = "Cehntro GTO Chopper Preview.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/h9Dq1Y1s/versions/JXrXrKHa/Lucassian%20Railways%20Pack%20v0.5.1.zip"
+url = "https://cdn.modrinth.com/data/h9Dq1Y1s/versions/vMgRmUx4/Cehntro%20GTO%20Chopper%20Preview.zip"
 hash-format = "sha512"
-hash = "070761347de76ddc18f3ff7fe22165f323f48e95dace35c2306ecfa150578f9b1466ca7d46398455b76e41110589965272ac3067065ea61a7940fce9d6fea25f"
+hash = "e51ebdb7dd19d345918d8aac0ccf15ef5f272a7c8b9457a812c360ac684d0d0bb6e122712eac093281430de9641f3ab9f19c48b372cad2f057c908cb47ea6b29"
 
 [update]
 [update.modrinth]
 mod-id = "h9Dq1Y1s"
-version = "JXrXrKHa"
+version = "vMgRmUx4"

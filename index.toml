@@ -5,8 +5,9 @@ file = "config/resourcepackoverrides.json"
 hash = "b9612cb37db4bb7174b88a4ddef5060f483033af75a81dea156da0d0984c92d4"
 
 [[files]]
-file = "mods/BTA-fabric-1.0.0-beta.2+1.20.1.jar"
-hash = "afa50ee6defe03f129eb7b5266dc61180669aa23925af42c58849654fa525154"
+file = "mods/addonslib.pw.toml"
+hash = "a6f49f342bc308d53aec89978db4ee060923421cf42e69b9b284f0ab22647d52"
+metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
@@ -24,6 +25,11 @@ hash = "059a497b3bc326f39e7585eca6021f04e9ce2545c21f00e57e72ef48643148ae"
 metafile = true
 
 [[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "a2de85ebe9629568398185b5b9554bcc0c54e322b214d78368485a6074a66279"
+metafile = true
+
+[[files]]
 file = "mods/blockus.pw.toml"
 hash = "5a8d353bab343c487cf35c1007e57d7768d3f5a48da0b7a26f5acf3f4708a880"
 metafile = true
@@ -31,6 +37,11 @@ metafile = true
 [[files]]
 file = "mods/brrp.pw.toml"
 hash = "488c7b2f1716a111e689954c22cb5c9b51dd9465e984a050c27b9715392f916e"
+metafile = true
+
+[[files]]
+file = "mods/bta.pw.toml"
+hash = "c31b90b5fd6242ff9d654b1c5d1ff57163868b47495b824324a77772f71e9c5d"
 metafile = true
 
 [[files]]
@@ -124,6 +135,11 @@ hash = "930bb7150387995f4764a33a41bc1dde3f0e977c0432010e96ea2076fcf6d85d"
 metafile = true
 
 [[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "493ed95320ee3cc9c2def86b9d0971c2ca4bb4215921c2a11208bee77d5dbfb5"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "5722e125bc53fc3ce7d9ceb4c89e9ad456c7d5f6dd937ef71cb8e2df8ecb6c52"
 metafile = true
@@ -176,6 +192,16 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "c4615062fb4e0928b1a97536d2f7f60eb04c4238d26783e622b0196196947d88"
+metafile = true
+
+[[files]]
+file = "mods/macaws-biomes-o-plenty.pw.toml"
+hash = "e53339b1e24c11f6b5de790378bbe5f20decd94924297b3f447e16c64a69795f"
+metafile = true
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "0f170663bb0f70d773ac5c3d24f09747253c5ba8a855b3a45fe7f1952e574b78"
 metafile = true
 
 [[files]]
@@ -296,6 +322,11 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "005d19ad26bdb3621c30c611caaf247ffa9ad32e66b65620291ec6517423aee2"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "ed83bb78d1d849e5e94d2bc0fdce9122107a4c2cc9ae3a724ffbd83cbe3ca42f"
 metafile = true
 
 [[files]]
@@ -420,6 +451,11 @@ file = "resourcepacks/dmr-signs.zip"
 hash = "2faa92e92b1e32a032aed5f74e47f31af1ec0f8d1079d67f5e5847928d8cac84"
 
 [[files]]
+file = "resourcepacks/dragon_railway.pw.toml"
+hash = "57f898c7176d8834896db84a53c3022d1650dd16c706ca922601c0378b5d0efb"
+metafile = true
+
+[[files]]
 file = "resourcepacks/elizabeth-and-c2c-trains.pw.toml"
 hash = "4463c31ce8170981f1a99e9ec30efe086917a9cfbe2a200f4eee09f3486391fe"
 metafile = true
@@ -445,7 +481,7 @@ hash = "f5641326448ea392ced5fee1cbd7c1f5ffa5dc433cdc382be4b163a611c812e5"
 
 [[files]]
 file = "resourcepacks/lcr.pw.toml"
-hash = "99780c05ad605b72362cc7bd1610ee1cb3a4220d7a0c3e525b683f751d01dc35"
+hash = "2c18bfe2359da8437698141622a8fb629598bb3cc73a73a6974aa1c5083d3d94"
 metafile = true
 
 [[files]]
@@ -491,6 +527,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/mtr-intercoupling.pw.toml"
 hash = "55d427b73601d542b45961c28702d79a966298a5ec307670f54d72aee0a4cc75"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mtr-irr.pw.toml"
+hash = "da3473a6cce89a58bb0ff18a84bf5c7efbba89df8ccb6274d91e9ba7bc5399f0"
 metafile = true
 
 [[files]]

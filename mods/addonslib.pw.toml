@@ -1,0 +1,13 @@
+name = "AddonsLib"
+filename = "addonslib-fabric-1.20.1-1.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cl5ec0Qm/versions/TdiqVn0G/addonslib-fabric-1.20.1-1.11.jar"
+hash-format = "sha512"
+hash = "a933dc471b2ec71f5c6790a017833f48446d867e1d4b38a984c2c47ecb1deea17aee043fd9b07af71a83275ece0292dd4b661da2d21fb233482a8e55ddc60e90"
+
+[update]
+[update.modrinth]
+mod-id = "cl5ec0Qm"
+version = "TdiqVn0G"

@@ -1,0 +1,13 @@
+name = "[MTR4] The PäRail Trains Addon"
+filename = "PaRail Trains Addon 3.2.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8t914mWo/versions/e0aQTdmz/PaRail%20Trains%20Addon%203.2.0.zip"
+hash-format = "sha512"
+hash = "edd94e4f4f818f60b6ea5335a445398f633e9431ff7e99581a95bea804641cdc54e5489dd26c28c30684100c73de7b8705fc34375dc62187e9ae64c54ede64fc"
+
+[update]
+[update.modrinth]
+mod-id = "8t914mWo"
+version = "e0aQTdmz"
