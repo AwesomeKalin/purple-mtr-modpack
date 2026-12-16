@@ -1,0 +1,13 @@
+name = "Texture Scaler"
+filename = "texturescaler-1.20.1-fabric-2.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "41ac38db4b29ae937558992525d0b8c85efd94d5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9037104
+project-id = 1699432

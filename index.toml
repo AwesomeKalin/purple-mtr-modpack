@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "b9612cb37db4bb7174b88a4ddef5060f483033af75a81dea156da0d0984c92d4"
+hash = "7da208b8f1c5c2cc23d90bc661a04f12a45912e6b237fc935099fa83e9de6277"
 
 [[files]]
 file = "mods/addonslib.pw.toml"
@@ -280,9 +280,8 @@ hash = "821587e4fd6cbb23dc6e29a9ebea5c0acf8967fca06ac887e1907f4eeee5fb73"
 metafile = true
 
 [[files]]
-file = "mods/resource-pack-overrides.pw.toml"
+file = "mods/resource-pack-overrides.pw.toml.disabled"
 hash = "1224221ef8ec2447a9723b25dc6a92dc0ecea87d90a13754e4895abd3a4c5a8c"
-metafile = true
 
 [[files]]
 file = "mods/russian-metro-addon.pw.toml"
@@ -327,6 +326,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender.pw.toml"
 hash = "ed83bb78d1d849e5e94d2bc0fdce9122107a4c2cc9ae3a724ffbd83cbe3ca42f"
+metafile = true
+
+[[files]]
+file = "mods/texture-scaler.pw.toml"
+hash = "29586f01563c83242e909f1455dc13c6c9b9a3cc778746e3d39c3e75d558040e"
 metafile = true
 
 [[files]]
@@ -377,24 +381,12 @@ file = "resourcepacks/Leah's Rail Pack v1.0.0.zip"
 hash = "886901b72ad158e9ce723093ed912035a6d7a869291a6a161a2edc335bc63e8f"
 
 [[files]]
-file = "resourcepacks/Mini_plane_2.0 (1).zip"
-hash = "30fea0b12f797af390dcb217b288c33df2c8e4ecf0ac562020674dd1ae78dc73"
-
-[[files]]
-file = "resourcepacks/PRL_Pack.zip"
-hash = "749c9f1c4f68f19e288bd9b1e495dd4e3520c3dd3cf2aeb3fcd4e588670ed146"
-
-[[files]]
 file = "resourcepacks/PurpleMTRS6.3.0.0.zip"
 hash = "403f8d6987643c465ed098e456930b2ea21e565cee5fb8f3563a6ad2e8cedd43"
 
 [[files]]
-file = "resourcepacks/TransCapital Announcement Pack (PvP Update).zip"
-hash = "e5bff5feccb203d6df543d716fb4dd7863caae94f9f5fdea7416bf8dd3962640"
-
-[[files]]
-file = "resourcepacks/Yutong_U12_ElectricBus_addon_v2.2.zip"
-hash = "703fcccd124473066f6a84fc1434fc839911236356a1af760f725283eaf3cfe8"
+file = "resourcepacks/TransCapital Announcement Pack (December Update).zip"
+hash = "c423d662f1fbf81510a057b98f04ac45d6d0736f78f32dfab4104e0facc6b36d"
 
 [[files]]
 file = "resourcepacks/british-rail-class-153.pw.toml"
@@ -474,10 +466,6 @@ metafile = true
 file = "resourcepacks/international-transportpack.pw.toml"
 hash = "aece98d8356cc93a0dc7ffcb5f66f1eb972de5147b0dac02ecf9569b9f0ee919"
 metafile = true
-
-[[files]]
-file = "resourcepacks/japaniture-fix.zip"
-hash = "f5641326448ea392ced5fee1cbd7c1f5ffa5dc433cdc382be4b163a611c812e5"
 
 [[files]]
 file = "resourcepacks/lcr.pw.toml"
@@ -597,6 +585,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/welcome-to-heaven-eyecandy.pw.toml"
 hash = "b064f4285bf0e4f49961657e1c7ec30f77e200d7b585742463c8c0465daadfe6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/world-pids-pack.pw.toml"
+hash = "950b1843a92eb51450cb633fd986ed37094d413e266c3cf02811a0c970bd627a"
 metafile = true
 
 [[files]]
